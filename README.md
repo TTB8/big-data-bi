@@ -29,5 +29,4 @@ Repositorio de prácticas del curso IFCT0134 de Ironhack.
 | Sesión | Práctica | Archivo |
 |---|---|---|
 | Sesion 01 | Mi repositorio del curso | Este README |
-
 | Sesión 04 | Condicionales y bucles | [Notebook](practicas/sesion-04-condicionales-y-bucles.ipynb) |
